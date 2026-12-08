@@ -1,16 +1,63 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# StudySync – Student Productivity Dashboard
 
-Currently, two official plugins are available:
+StudySync is a React-based student productivity dashboard designed to help students organize their academic activities and improve their daily productivity.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Dashboard:** Overview of tasks and productivity.
+- **Task Management:** Create, search, complete and delete tasks.
+- **Attendance Tracker:** Calculate attendance percentage and track the 75% attendance requirement.
+- **Smart Notes:** Create and manage personal study notes.
+- **Pomodoro Timer:** Manage focused study sessions with a customizable timer.
+- **Profile:** View student information, skills and goals.
+- **Theme Support:** Dark and light mode.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- HTML5
+- Tailwind CSS
+- Vite
+- Framer Motion
+- React Hot Toast
+- Browser LocalStorage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/bhargab2707/student-dashboard.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd student-dashboard
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## Data Storage
+
+The application uses browser LocalStorage to retain supported user data, such as tasks and notes, across page refreshes.
+
+It currently operates as a frontend application without a central backend database.
+
+## Project Repository
+
+[GitHub – Student Dashboard](https://github.com/bhargab2707/student-dashboard)
